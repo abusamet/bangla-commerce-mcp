@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bangla-commerce-mcp"
+version = "0.1.0"
+description = "Model Context Protocol server giving AI agents Bangladesh commerce tools: Bangla/Banglish order parsing, BD phone validation, delivery zones, missing-field questions, BDT formatting"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["mcp", "model-context-protocol", "bangla", "bangladesh", "f-commerce", "ai-agents"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+bangla-commerce-mcp = "bangla_commerce_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abusamet/bangla-commerce-mcp"
+Repository = "https://github.com/abusamet/bangla-commerce-mcp"
+
+[tool.setuptools.packages.find]
+where = ["src"]
