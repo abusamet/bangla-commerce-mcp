@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="bangla-commerce-mcp banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1628"/>
+      <stop offset="1" stop-color="#12294d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9a227"/>
+      <stop offset="1" stop-color="#f2d57e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="0" y="352" width="1280" height="8" fill="url(#gold)"/>
+  <circle cx="1120" cy="70" r="150" fill="none" stroke="#c9a227" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1120" cy="70" r="105" fill="none" stroke="#c9a227" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="1120" cy="70" r="60" fill="none" stroke="#f2d57e" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="80" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#f2d57e" letter-spacing="6">MODEL CONTEXT PROTOCOL · BANGLADESH COMMERCE</text>
+  <text x="76" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">bangla-commerce-mcp</text>
+  <text x="80" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" fill="#c7d3e8">Bangla · Banglish · English order messages → structured tools for AI agents</text>
+  <text x="80" y="318" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#8fa5c4">parse orders · validate BD phones · delivery zones · missing fields · format BDT</text>
+</svg>
